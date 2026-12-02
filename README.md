@@ -32,7 +32,7 @@
 
 ### 💬 Get in Touch!
 - **Ask me about:** Any of my projects listed above!
-- **Email:** [JingaiAtari-San@outlook.jp](mailto:JingaiAtari-San@outlook.jp) 📩
+- **Email:** [github@mail.jatari-mate.jp](mailto:github@mail.jatari-mate.jp) 📩
 
 ---
 
